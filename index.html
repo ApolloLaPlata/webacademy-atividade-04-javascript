@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechStore — Loja Interativa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div>
+        <h1>TechStore</h1>
+        <p class="tagline">Suas tecnologias favoritas em um só lugar!</p>
+      </div>
+      <nav>
+        <ul class="menu">
+          <li><a href="#novidades">Novidades</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="novidades">
+      <h2>Novidades da Loja</h2>
+      <p id="textoNovidade">Bem-vindo à TechStore! Confira nossas promoções da semana.</p>
+      <button id="btnAtualizar" class="btn">Atualizar novidades</button>
+      <button id="btnCor" class="btn btn-secondary">Mudar cor de fundo</button>
+    </section>
+
+    <section id="contato">
+      <h2>Fale Conosco</h2>
+      <form id="formContato" action="#" method="POST" class="contact-form" novalidate>
+        <div class="form-group">
+          <label for="nome">Nome:</label>
+          <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+        </div>
+        <div class="form-group">
+          <label for="email">E-mail:</label>
+          <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com">
+        </div>
+        <div class="form-group">
+          <label for="mensagem">Mensagem:</label>
+          <textarea id="mensagem" name="mensagem" rows="4" placeholder="Escreva sua mensagem..."></textarea>
+        </div>
+        <button type="submit" class="btn">Enviar Mensagem</button>
+      </form>
+      <p id="feedback" class="feedback"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Vinicius Miranda de Farias — Web Academy EAD Turma 3 — 07/12/2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
